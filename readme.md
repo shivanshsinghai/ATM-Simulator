@@ -1,5 +1,5 @@
 
-# 🏧 ATM Simulator Using Python
+# 🏧 ATM-Simulator
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
